@@ -1,0 +1,7 @@
+gradio==4.44.0
+openai
+langchain
+langchain-community
+langchain-core
+langchain-openai
+setuptools
